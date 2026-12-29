@@ -6,3 +6,6 @@ python-multipart==0.0.37
 httpx==0.29.0
 pytest==9.2.0
 sentence-transformers==6.3.0
+psycopg[binary]==3.3.11
+python-dotenv==1.2.5
+pgvector==0.5.1
